@@ -1,0 +1,120 @@
+[
+  {
+    "id": 1,
+    "title": "Mankuthimmana Kagga",
+    "poet": "D. V. Gundappa",
+    "text": "ಹುಲ್ಲಾಗು ಬೆಟ್ಟದಡಿ, ಮನೆಗೆ ಮಲ್ಲಿಗೆಯಾಗu\nಕಲ್ಲಾಗು ಕಷ್ಟಗಳ ಮಳೆಯ ವಿಧಿಯು ಸುರಿಯೆ\nಬೆಲ್ಲ ಸಕ್ಕರೆಯಾಗು ದೀನದುರ್ಬಲರಿಂಗೆ\nಎಲ್ಲರೊಳಗೊಂದಾಗು ಮಂಕುತಿಮ್ಮ",
+    "englishText": "Be like the grass at the foot of the hill, be like the jasmine to the home;\nBe like a stone when the rain of fate pours down difficulties;\nBe like jaggery and sugar to the poor and weak;\nBe one among all, O Mankuthimma.",
+    "wordMeanings": {
+      "ಹುಲ್ಲಾಗು": "Become like grass",
+      "ಬೆಟ್ಟದಡಿ": "At the foot of the mountain",
+      "ಮಲ್ಲಿಗೆ": "Jasmine flower",
+      "ಕಲ್ಲಾಗು": "Become like a stone",
+      "ವಿಧಿಯು": "Fate/destiny",
+      "ದೀನ": "Poor/helpless",
+      "ದುರ್ಬಲ": "Weak",
+      "ಒಳಗೊಂದಾಗು": "Become one with all"
+    },
+    "bhavartha": "Be humble like grass growing at the base of a mountain. Spread fragrance and joy like jasmine in a home. Stand firm like a rock when the rain of difficulties pours down by fate. Be sweet like jaggery and sugar to the poor and weak. Merge yourself with everyone and become one with all, says Mankutimma.",
+    "audio": "mankuthimmana_kagga.mp3",
+    "poetBio": "Devanahalli Venkataramanaiah Gundappa (DVG) was a renowned Kannada philosopher, writer, and journalist. His 'Mankuthimmana Kagga' is considered one of the finest philosophical works in Kannada literature.",
+    "poetWorks": [
+      "Mankuthimmana Kagga",
+      "Marula Muniyana Kagga",
+      "Sahitya Shakti",
+      "Jeevana Dharma Yoga"
+    ],
+    "quiz": [
+      {
+        "question": "ಹುಲ್ಲಾಗು means?",
+        "options": ["Be strong", "Be humble like grass", "Be fast", "Be loud"],
+        "correctAnswerIndex": 1
+      },
+      {
+        "question": "What should one be like when difficulties pour down?",
+        "options": ["Water", "Stone", "Wind", "Fire"],
+        "correctAnswerIndex": 1
+      },
+      {
+        "question": "What is the main moral of this poem?",
+        "options": ["Be selfish", "Be proud", "Be humble and kind to all", "Be lazy"],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Hachivu Kannada Deepa",
+    "poet": "D. S. Karki",
+    "text": "ಹಚ್ಚೇವು ಕನ್ನಡದ ದೀಪ\nಕರುನಾಡ ದೀಪ ಸಿರಿನುಡಿಯ ದೀಪ\nಒಲವೆತ್ತಿ ಹಿಡಿದ ದೀಪ",
+    "englishText": "We shall light the lamp of Kannada\nThe lamp of Karunadu, the lamp of the glorious language\nThe lamp held aloft with love.",
+    "wordMeanings": {
+      "ಹಚ್ಚೇವು": "We shall light",
+      "ದೀಪ": "Lamp",
+      "ಕರುನಾಡ": "Karnataka (land of Kannada)",
+      "ಸಿರಿನುಡಿ": "Rich/glorious language",
+      "ಒಲವೆತ್ತಿ": "With love/affection",
+      "ಹಿಡಿದ": "Holding"
+    },
+    "bhavartha": "This patriotic poem pledges to light the lamp of Kannada language. It celebrates Karnataka as the land of this rich language and vows to keep its flame burning bright through love and dedication.",
+    "audio": "hachivu_kannada_deepa.mp3",
+    "poetBio": "D.S. Karki was a celebrated Kannada poet and educator, known for his patriotic verses that inspired love for Kannada language and culture among the masses.",
+    "poetWorks": [
+      "Nakshatra Gana",
+      "Bhavadipti",
+      "Kannada Deepa"
+    ],
+    "quiz": [
+      {
+        "question": "'ದೀಪ' means?",
+        "options": ["Water", "Lamp", "Sky", "Earth"],
+        "correctAnswerIndex": 1
+      },
+      {
+        "question": "Which language is being celebrated in this poem?",
+        "options": ["Hindi", "Telugu", "Kannada", "Tamil"],
+        "correctAnswerIndex": 2
+      },
+      {
+        "question": "How is the lamp held?",
+        "options": ["With hate", "With fear", "With love", "With anger"],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Ellarigu Aane Ellarigu Kone",
+    "poet": "Kuvempu",
+    "text": "ಎಲ್ಲರಿಗೂ ಆನೆ ಎಲ್ಲರಿಗೂ ಕೊನೆ\nಮನುಜನೆ ಮಹಾತ್ಮನೆ ಮೂಢನೆ ಮಹಾಮೂಢನೆ\nಯಾರಿಗೂ ಕೊನೆ ಇಲ್ಲ ಯಾರಿಗೂ ಆನೆ ಇಲ್ಲ",
+    "englishText": "Dignity for all, an end for all\nWhether a man, a Mahatma, a fool, or a great fool\nNo one is without an end, no one is without dignity.",
+    "wordMeanings": {
+      "ಆನೆ": "Dignity/honor",
+      "ಕೊನೆ": "End/death",
+      "ಮನುಜ": "Human being",
+      "ಮಹಾತ್ಮ": "Great soul",
+      "ಮೂಢ": "Foolish person",
+      "ಮಹಾಮೂಢ": "Great fool"
+    },
+    "bhavartha": "Death is inevitable for everyone — whether one is a great soul or a great fool. No one has permanent honor, and no one can escape death. This poem teaches the equality of all humans before death.",
+    "audio": "ellarigu_aane.mp3",
+    "poetBio": "Kuppali Venkatappa Puttappa (Kuvempu) was the first Kannada writer to receive the Jnanpith Award. He is widely regarded as the greatest Kannada poet of the 20th century.",
+    "poetWorks": [
+      "Sri Ramayana Darshanam",
+      "Malegalalli Madumagalu",
+      "Kanooru Heggadathi"
+    ],
+    "quiz": [
+      {
+        "question": "'ಕೊನೆ' means?",
+        "options": ["Beginning", "Middle", "End/Death", "Life"],
+        "correctAnswerIndex": 2
+      },
+      {
+        "question": "According to Kuvempu, who faces the 'end'?",
+        "options": ["Only fools", "Only kings", "Everyone", "Nobody"],
+        "correctAnswerIndex": 2
+      }
+    ]
+  }
+]

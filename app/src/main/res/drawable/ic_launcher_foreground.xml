@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Decorative Ornamental Border (Light Gold) -->
+    <path
+        android:strokeColor="#40D4AF37"
+        android:strokeWidth="1"
+        android:pathData="M20,20 L88,20 L88,88 L20,88 Z" />
+
+    <!-- Open Book - Main Body -->
+    <path
+        android:fillColor="#FDF5E6"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="0.8"
+        android:pathData="M54,42 C44,42 34,44 24,47 L24,77 C34,74 44,72 54,72 C64,72 74,74 84,77 L84,47 C74,44 64,42 54,42 Z" />
+
+    <!-- Book Center Spine -->
+    <path
+        android:strokeColor="#3E2723"
+        android:strokeWidth="0.8"
+        android:pathData="M54,42 L54,72" />
+
+    <!-- Paper Lines (Symbolic Text) -->
+    <path
+        android:strokeColor="#203E2723"
+        android:strokeWidth="0.5"
+        android:pathData="M28,52 L50,52 M28,57 L50,57 M28,62 L50,62 M58,52 L80,52 M58,57 L80,57 M58,62 L80,62" />
+
+    <!-- Golden Quill Pen -->
+    <group android:rotation="-15" android:pivotX="70" android:pivotY="45">
+        <!-- Feather Part -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M70,30 C68,35 68,45 70,55 C71,60 73,65 75,70 L65,70 C67,65 69,60 70,55 C72,45 72,35 70,30 Z" />
+        <!-- Nib/Stem -->
+        <path
+            android:strokeColor="#3E2723"
+            android:strokeWidth="0.5"
+            android:pathData="M70,30 L70,72" />
+    </group>
+
+    <!-- Kannada Title Placeholder (Symbolic Shapes) -->
+    <!-- "ಕಾವ್ಯ ಕನಜ" -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M35,82 C34,82 33,83 33,84 C33,85 34,86 35,86 C36,86 37,85 37,84 C37,83 36,82 35,82 Z M42,82 L44,82 C45,82 46,83 46,84 L46,85 C46,86 45,87 44,87 L42,87 L42,82 Z M50,82 C49,82 48,83 48,84 C48,85 49,86 50,86 C51,86 52,85 52,84 C52,83 51,82 50,82 Z M58,82 L60,82 C61,82 62,83 62,84 L62,85 C62,86 61,87 60,87 L58,87 L58,82 Z M68,82 C67,82 66,83 66,84 C66,85 67,86 68,86 C69,86 70,85 70,84 C70,83 69,82 68,82 Z" />
+
+    <!-- English Subtitle: Poetry Granary (Simplified dotted line representation) -->
+    <path
+        android:strokeColor="#603E2723"
+        android:strokeWidth="0.3"
+        android:pathData="M35,92 L73,92"
+        android:strokeLineCap="round" />
+
+</vector>
